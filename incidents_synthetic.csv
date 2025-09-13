@@ -1,0 +1,611 @@
+incident_id,date,line_id,shift,role,tenure_months,age,ppe_violation,loto_violation,skipped_step,wrong_tool,miscalibration,ergonomics_issue,injury,severity,ppe_quiz,loto_quiz,sop_quiz,root_cause
+INC-10000,2025-03-22,Line-3,Day,Operator,12,30,0,1,0,0,1,1,0,0,73,68,80,Time pressure
+INC-10001,2025-03-05,Line-3,Swing,Maintenance,36,30,0,0,0,0,0,0,0,0,83,70,48,Lack of training
+INC-10002,2025-03-02,Line-3,Day,Operator,3,25,0,0,1,1,0,0,0,0,78,79,81,Equipment failure
+INC-10003,2025-03-02,Line-3,Day,Temp,0,37,0,0,0,1,0,0,1,1,63,66,80,Staffing
+INC-10004,2025-04-27,Line-1,Day,Operator,20,52,0,1,0,0,0,0,0,0,75,73,70,
+INC-10005,2025-03-30,Line-3,Day,Operator,30,24,0,0,0,0,0,0,0,0,66,76,72,
+INC-10006,2025-02-25,Line-1,Night,Technician,38,34,0,1,0,0,0,0,0,0,78,48,59,
+INC-10007,2025-03-23,Line-3,Swing,Maintenance,12,46,0,0,0,0,0,0,0,0,79,68,70,Time pressure
+INC-10008,2025-03-15,Line-4,Night,Maintenance,30,33,0,0,0,0,0,0,0,0,70,92,79,Lack of training
+INC-10009,2025-01-29,Line-3,Night,Technician,17,38,0,1,0,0,0,0,0,0,82,35,89,Lack of training
+INC-10010,2025-02-13,Line-4,Day,Operator,15,24,0,0,0,0,0,0,0,0,78,67,70,Time pressure
+INC-10011,2025-03-17,Line-3,Day,Maintenance,28,37,0,1,0,0,0,0,0,0,66,58,75,Staffing
+INC-10012,2025-04-23,Line-3,Swing,Maintenance,25,32,1,0,0,1,0,0,0,0,52,75,93,Equipment failure
+INC-10013,2025-03-03,Line-2,Day,Operator,0,42,0,0,0,0,0,0,0,0,67,66,81,Lack of training
+INC-10014,2025-02-23,Line-4,Day,Operator,35,44,0,0,0,0,1,0,0,0,89,87,65,Lack of training
+INC-10015,2025-03-11,Line-3,Night,Temp,34,57,1,1,0,0,0,1,0,0,75,72,90,Time pressure
+INC-10016,2025-02-22,Line-1,Swing,Operator,10,39,0,0,0,0,0,0,0,0,69,73,82,Time pressure
+INC-10017,2025-03-01,Line-1,Day,Maintenance,22,36,1,0,0,0,0,0,1,1,67,79,85,Lack of training
+INC-10018,2025-03-08,Line-1,Day,Operator,23,35,0,1,0,0,0,0,1,3,82,65,67,Complacency
+INC-10019,2025-02-12,Line-3,Night,Technician,21,30,1,0,0,0,0,0,0,0,68,78,86,Equipment failure
+INC-10020,2025-04-01,Line-2,Swing,Operator,11,37,0,0,0,0,0,1,0,0,73,53,73,Time pressure
+INC-10021,2025-02-09,Line-4,Day,Supervisor,9,31,0,0,0,0,0,1,0,0,78,84,83,Equipment failure
+INC-10022,2025-02-07,Line-3,Day,Operator,17,35,0,0,0,0,0,0,0,0,71,87,69,Time pressure
+INC-10023,2025-03-13,Line-4,Night,Operator,32,45,0,0,0,0,0,0,0,0,64,80,85,Time pressure
+INC-10024,2025-03-29,Line-3,Day,Maintenance,24,24,1,0,0,1,0,1,0,0,67,95,77,Time pressure
+INC-10025,2025-03-13,Line-1,Day,Technician,13,44,0,0,1,0,0,0,0,0,82,87,88,Time pressure
+INC-10026,2025-03-05,Line-2,Swing,Maintenance,27,45,0,1,0,0,0,0,0,0,80,48,76,Lack of training
+INC-10027,2025-03-01,Line-3,Day,Operator,0,32,0,0,0,0,1,0,0,0,66,100,69,
+INC-10028,2025-02-25,Line-3,Day,Operator,31,18,0,0,0,0,0,0,0,0,75,92,83,Staffing
+INC-10029,2025-04-08,Line-2,Day,Operator,0,28,0,0,1,1,0,0,0,0,71,67,71,Time pressure
+INC-10030,2025-03-17,Line-3,Day,Temp,13,45,0,0,0,0,0,1,0,0,95,71,91,Lack of training
+INC-10031,2025-02-27,Line-1,Swing,Technician,4,33,1,0,0,0,1,0,0,0,71,83,87,Equipment failure
+INC-10032,2025-02-20,Line-2,Day,Maintenance,2,25,0,0,1,1,0,0,0,0,79,92,77,Complacency
+INC-10033,2025-03-25,Line-3,Day,Technician,31,29,0,0,0,0,0,0,0,0,81,75,88,Lack of training
+INC-10034,2025-04-07,Line-1,Swing,Operator,12,41,0,0,0,0,0,0,0,0,63,88,72,Complacency
+INC-10035,2025-04-04,Line-1,Swing,Operator,22,38,0,0,0,0,0,1,0,0,71,62,62,Lack of training
+INC-10036,2025-02-17,Line-1,Day,Temp,17,31,1,0,1,0,0,0,0,0,72,71,65,Complacency
+INC-10037,2025-02-28,Line-1,Day,Temp,23,30,0,0,0,0,0,0,1,1,84,89,74,Complacency
+INC-10038,2025-02-25,Line-2,Swing,Operator,18,30,1,0,0,0,1,0,0,0,86,87,82,Complacency
+INC-10039,2025-03-03,Line-4,Night,Technician,2,25,0,0,1,0,0,0,0,0,84,57,71,Staffing
+INC-10040,2025-03-31,Line-4,Swing,Supervisor,29,48,0,0,1,0,0,0,0,0,97,75,79,Lack of training
+INC-10041,2025-04-19,Line-1,Swing,Technician,12,31,1,0,0,0,0,0,1,2,79,93,87,Equipment failure
+INC-10042,2025-03-18,Line-3,Night,Technician,0,44,0,0,1,0,0,0,0,0,56,88,62,Complacency
+INC-10043,2025-02-21,Line-4,Night,Maintenance,12,47,1,0,0,1,0,0,0,0,64,78,87,Staffing
+INC-10044,2025-03-07,Line-2,Night,Operator,36,42,0,1,0,0,0,0,1,2,76,41,75,Lack of training
+INC-10045,2025-04-26,Line-1,Night,Maintenance,28,30,0,0,0,0,0,0,0,0,75,70,74,Time pressure
+INC-10046,2025-03-10,Line-3,Day,Operator,13,37,0,1,0,0,0,1,0,0,83,38,76,Complacency
+INC-10047,2025-03-01,Line-2,Day,Maintenance,13,33,0,0,1,0,0,0,1,1,81,95,67,Complacency
+INC-10048,2025-03-03,Line-3,Night,Temp,14,25,1,0,0,0,0,0,0,0,83,74,50,Equipment failure
+INC-10049,2025-03-18,Line-2,Night,Operator,42,36,0,0,0,0,0,0,0,0,63,97,94,Time pressure
+INC-10050,2025-02-17,Line-3,Day,Technician,22,23,0,0,1,0,0,0,0,0,82,69,73,Staffing
+INC-10051,2025-02-24,Line-3,Day,Operator,23,44,0,0,1,0,0,0,0,0,76,61,76,Lack of training
+INC-10052,2025-04-04,Line-4,Day,Operator,30,29,1,0,0,0,0,0,0,0,58,71,87,Lack of training
+INC-10053,2025-03-17,Line-2,Day,Operator,20,35,0,0,0,0,0,0,0,0,77,68,92,Equipment failure
+INC-10054,2025-03-11,Line-1,Day,Operator,14,36,0,0,0,0,0,0,1,1,57,95,77,Lack of training
+INC-10055,2025-04-05,Line-2,Day,Operator,15,31,0,0,0,0,0,0,0,0,80,92,74,Lack of training
+INC-10056,2025-02-20,Line-3,Day,Maintenance,17,39,0,0,0,1,1,0,0,0,70,83,78,Staffing
+INC-10057,2025-02-28,Line-3,Night,Operator,17,29,0,0,0,0,0,0,0,0,77,63,71,Staffing
+INC-10058,2025-03-16,Line-1,Night,Maintenance,26,41,0,0,0,0,1,0,0,0,87,69,85,Lack of training
+INC-10059,2025-03-15,Line-1,Day,Technician,18,21,1,0,0,0,0,0,0,0,64,84,87,Complacency
+INC-10060,2025-02-06,Line-4,Night,Maintenance,26,35,1,1,1,0,0,0,0,0,77,46,62,Lack of training
+INC-10061,2025-02-26,Line-2,Day,Supervisor,17,51,1,0,0,0,0,0,0,0,59,60,77,Lack of training
+INC-10062,2025-03-04,Line-3,Night,Operator,18,24,0,0,0,0,0,0,0,0,61,63,78,Complacency
+INC-10063,2025-03-19,Line-2,Day,Temp,0,27,1,1,0,0,1,0,0,0,62,39,85,Staffing
+INC-10064,2025-03-15,Line-3,Night,Operator,28,38,0,0,0,1,1,0,0,0,83,58,84,Time pressure
+INC-10065,2025-03-06,Line-3,Night,Technician,22,35,0,0,0,0,0,1,0,0,62,89,79,Lack of training
+INC-10066,2025-01-29,Line-2,Night,Supervisor,29,37,0,0,0,0,1,0,0,0,72,75,57,Lack of training
+INC-10067,2025-03-07,Line-3,Night,Technician,0,38,0,1,0,1,0,0,0,0,67,57,74,Complacency
+INC-10068,2025-03-10,Line-2,Night,Supervisor,43,39,0,0,0,1,0,0,0,0,72,77,69,Lack of training
+INC-10069,2025-06-02,Line-3,Day,Operator,16,43,1,0,0,0,0,0,0,0,62,79,77,Staffing
+INC-10070,2025-03-03,Line-4,Swing,Maintenance,31,37,0,0,0,0,0,0,0,0,80,72,90,Time pressure
+INC-10071,2025-03-16,Line-2,Night,Operator,5,31,0,0,0,0,0,0,1,1,75,73,83,Equipment failure
+INC-10072,2025-04-11,Line-2,Swing,Supervisor,25,40,0,0,0,0,0,1,0,0,90,88,83,Lack of training
+INC-10073,2025-03-30,Line-2,Swing,Operator,5,51,1,0,0,0,0,1,0,0,50,87,94,Lack of training
+INC-10074,2025-04-20,Line-1,Day,Supervisor,10,32,0,0,0,0,0,0,1,1,58,90,80,Lack of training
+INC-10075,2025-02-06,Line-3,Day,Operator,40,25,0,0,0,0,0,0,0,0,73,72,87,Complacency
+INC-10076,2025-02-14,Line-1,Day,Supervisor,15,43,0,0,0,0,0,1,0,0,86,70,53,
+INC-10077,2025-02-23,Line-2,Swing,Operator,20,32,0,0,0,0,0,0,0,0,74,95,72,Lack of training
+INC-10078,2025-02-04,Line-1,Day,Maintenance,28,18,1,0,0,0,0,0,0,0,51,68,88,Complacency
+INC-10079,2025-03-10,Line-3,Day,Operator,23,41,0,0,0,0,0,0,0,0,83,82,90,Complacency
+INC-10080,2025-02-15,Line-4,Day,Technician,19,29,0,0,0,0,0,0,0,0,79,80,82,Equipment failure
+INC-10081,2025-04-26,Line-1,Night,Operator,22,33,0,0,0,0,0,0,0,0,90,69,88,Complacency
+INC-10082,2025-02-18,Line-3,Swing,Maintenance,46,36,0,0,0,0,0,0,0,0,91,83,82,Equipment failure
+INC-10083,2025-02-28,Line-1,Night,Operator,17,35,0,0,0,0,1,1,0,0,68,75,77,Time pressure
+INC-10084,2025-03-31,Line-3,Day,Operator,20,40,0,0,1,0,0,0,0,0,61,87,68,Lack of training
+INC-10085,2025-02-09,Line-3,Day,Technician,30,30,0,0,0,0,0,0,0,0,85,82,69,Complacency
+INC-10086,2025-02-03,Line-3,Day,Maintenance,31,38,0,0,0,0,0,1,0,0,80,82,78,Equipment failure
+INC-10087,2025-03-13,Line-3,Day,Operator,32,31,0,0,0,1,0,0,0,0,69,82,100,Lack of training
+INC-10088,2025-03-15,Line-3,Day,Maintenance,25,40,0,1,1,0,0,0,0,0,92,35,81,Time pressure
+INC-10089,2025-03-30,Line-2,Day,Maintenance,4,39,0,0,1,0,1,0,0,0,77,87,77,Equipment failure
+INC-10090,2025-03-23,Line-2,Night,Maintenance,37,25,1,1,0,0,0,0,0,0,65,48,90,Lack of training
+INC-10091,2025-03-16,Line-1,Day,Technician,4,43,0,0,0,0,1,0,0,0,97,64,70,Complacency
+INC-10092,2025-02-20,Line-4,Night,Technician,21,29,0,0,0,0,0,0,0,0,85,72,70,Complacency
+INC-10093,2025-03-14,Line-2,Night,Technician,8,41,0,0,0,0,0,0,0,0,90,72,75,Time pressure
+INC-10094,2025-03-16,Line-1,Swing,Temp,17,37,0,0,0,1,0,0,0,0,70,98,75,Equipment failure
+INC-10095,2025-02-19,Line-4,Swing,Temp,21,50,1,0,0,0,0,0,0,0,67,61,76,Equipment failure
+INC-10096,2025-05-08,Line-1,Day,Technician,21,31,0,0,0,0,0,0,0,0,86,76,65,Lack of training
+INC-10097,2025-03-21,Line-1,Day,Technician,23,30,1,0,0,0,0,1,0,0,57,88,83,
+INC-10098,2025-02-14,Line-2,Night,Operator,37,33,0,0,1,0,1,0,0,0,84,76,67,Equipment failure
+INC-10099,2025-03-31,Line-4,Day,Temp,23,31,1,0,0,0,0,0,0,0,86,76,74,Staffing
+INC-10100,2025-04-05,Line-2,Day,Technician,15,41,1,0,0,0,0,0,0,0,70,88,84,Time pressure
+INC-10101,2025-03-19,Line-4,Swing,Maintenance,29,19,0,0,0,1,1,0,0,0,91,56,81,Complacency
+INC-10102,2025-03-02,Line-1,Day,Operator,32,24,1,0,0,1,0,0,0,0,76,70,80,Lack of training
+INC-10103,2025-02-19,Line-1,Swing,Technician,3,24,0,0,0,1,1,1,0,0,62,100,85,
+INC-10104,2025-03-06,Line-4,Night,Operator,25,42,1,0,1,0,0,0,0,0,75,49,80,Time pressure
+INC-10105,2025-03-17,Line-2,Day,Operator,26,49,0,0,1,0,0,0,0,0,91,58,64,Lack of training
+INC-10106,2025-03-09,Line-1,Night,Maintenance,14,33,0,0,0,1,0,0,0,0,78,75,75,Time pressure
+INC-10107,2025-04-22,Line-4,Day,Supervisor,34,32,0,0,0,0,0,0,0,0,64,76,76,Lack of training
+INC-10108,2025-03-26,Line-2,Swing,Operator,16,34,0,0,1,0,0,1,0,0,72,60,68,Time pressure
+INC-10109,2025-02-16,Line-2,Swing,Technician,19,44,1,0,0,0,0,0,1,1,86,78,93,Lack of training
+INC-10110,2025-02-12,Line-3,Swing,Supervisor,15,25,0,0,0,1,0,0,0,0,59,76,79,Time pressure
+INC-10111,2025-03-21,Line-3,Day,Technician,18,36,0,0,0,1,0,0,0,0,75,86,80,Lack of training
+INC-10112,2025-03-03,Line-1,Night,Technician,4,42,0,0,0,0,0,0,0,0,68,65,74,Time pressure
+INC-10113,2025-03-28,Line-3,Swing,Operator,0,38,0,1,1,0,0,0,0,0,66,74,66,Lack of training
+INC-10114,2025-03-21,Line-3,Swing,Supervisor,37,35,0,1,1,0,0,0,0,0,82,62,75,Lack of training
+INC-10115,2025-03-06,Line-1,Night,Operator,7,43,1,0,0,0,0,0,0,0,62,65,89,Time pressure
+INC-10116,2025-02-17,Line-1,Night,Maintenance,6,18,0,0,0,0,0,0,0,0,81,65,84,Lack of training
+INC-10117,2025-02-04,Line-2,Day,Operator,0,40,0,0,0,0,0,0,0,0,90,72,86,Equipment failure
+INC-10118,2025-03-14,Line-4,Night,Operator,10,28,0,0,0,1,0,1,0,0,87,67,76,Equipment failure
+INC-10119,2025-02-09,Line-4,Night,Operator,2,18,0,0,0,0,0,0,0,0,81,70,73,
+INC-10120,2025-02-16,Line-4,Day,Temp,37,38,0,0,0,0,0,0,0,0,82,66,87,Lack of training
+INC-10121,2025-03-12,Line-4,Day,Operator,30,46,0,0,0,0,0,0,0,0,89,82,72,Time pressure
+INC-10122,2025-03-10,Line-3,Swing,Supervisor,9,32,0,0,1,0,0,0,0,0,81,82,68,Staffing
+INC-10123,2025-02-11,Line-1,Night,Maintenance,45,42,0,0,0,0,0,0,0,0,68,80,80,Time pressure
+INC-10124,2025-04-09,Line-2,Day,Technician,29,48,0,0,0,0,1,0,0,0,80,68,66,Time pressure
+INC-10125,2025-04-08,Line-3,Day,Supervisor,14,45,0,0,0,0,0,0,0,0,95,84,78,Time pressure
+INC-10126,2025-03-22,Line-1,Day,Operator,0,48,1,1,0,0,0,1,1,2,65,62,71,Time pressure
+INC-10127,2025-03-22,Line-2,Day,Maintenance,45,40,0,1,1,0,0,1,0,0,76,58,65,Equipment failure
+INC-10128,2025-03-22,Line-2,Day,Maintenance,1,34,0,0,0,1,0,0,0,0,77,74,72,Complacency
+INC-10129,2025-08-12,Line-4,Night,Operator,0,19,0,0,1,0,0,0,0,0,82,62,62,Lack of training
+INC-10130,2025-04-05,Line-1,Day,Technician,30,31,0,0,0,0,0,0,0,0,76,71,70,Lack of training
+INC-10131,2025-03-26,Line-3,Day,Maintenance,47,26,1,1,0,1,0,0,1,3,54,67,76,Lack of training
+INC-10132,2025-02-18,Line-4,Day,Technician,34,53,0,0,0,0,0,1,0,0,69,57,88,Lack of training
+INC-10133,2025-03-02,Line-3,Day,Operator,24,32,0,0,0,0,0,0,0,0,55,59,63,Lack of training
+INC-10134,2025-05-27,Line-2,Night,Temp,25,35,1,1,1,0,0,1,0,0,79,53,80,Lack of training
+INC-10135,2025-01-30,Line-1,Night,Temp,28,38,0,0,0,1,0,0,0,0,63,63,76,Complacency
+INC-10136,2025-02-25,Line-3,Day,Operator,27,34,1,0,0,0,0,0,0,0,61,81,92,Lack of training
+INC-10137,2025-04-09,Line-1,Night,Operator,21,49,0,1,0,0,1,0,0,0,76,51,78,Lack of training
+INC-10138,2025-02-19,Line-2,Day,Temp,19,28,1,0,1,0,0,0,0,0,72,65,79,Complacency
+INC-10139,2025-03-27,Line-3,Day,Operator,17,35,0,0,0,0,0,0,0,0,79,86,82,Lack of training
+INC-10140,2025-03-09,Line-1,Swing,Operator,8,27,0,0,0,0,0,0,0,0,84,71,93,Equipment failure
+INC-10141,2025-02-21,Line-2,Day,Temp,14,22,0,0,0,0,0,0,0,0,81,68,78,Time pressure
+INC-10142,2025-01-27,Line-3,Swing,Maintenance,0,28,0,0,1,0,0,0,0,0,72,94,62,Staffing
+INC-10143,2025-03-13,Line-3,Night,Operator,16,33,0,1,1,1,1,0,0,0,52,71,74,Complacency
+INC-10144,2025-02-18,Line-1,Night,Maintenance,6,30,0,0,0,0,0,0,0,0,88,68,65,Time pressure
+INC-10145,2025-03-05,Line-4,Day,Temp,4,27,1,0,0,0,0,0,0,0,77,100,85,
+INC-10146,2025-03-22,Line-1,Day,Operator,20,21,0,0,0,0,0,0,0,0,61,77,76,Complacency
+INC-10147,2025-04-02,Line-3,Swing,Operator,34,33,0,0,0,0,0,0,0,0,70,81,70,Complacency
+INC-10148,2025-02-25,Line-3,Swing,Technician,29,20,0,0,0,0,0,1,0,0,70,98,83,Time pressure
+INC-10149,2025-02-21,Line-4,Night,Technician,0,40,1,0,1,0,0,0,1,1,44,73,85,Lack of training
+INC-10150,2025-02-09,Line-4,Swing,Maintenance,6,34,0,0,0,1,0,0,0,0,78,58,71,Lack of training
+INC-10151,2025-04-04,Line-1,Night,Operator,29,20,1,0,0,0,0,1,0,0,67,95,96,Time pressure
+INC-10152,2025-05-18,Line-2,Day,Operator,6,31,1,0,0,0,0,0,0,0,74,58,69,Equipment failure
+INC-10153,2025-04-08,Line-2,Day,Temp,15,27,1,0,0,0,0,0,0,0,40,77,90,Time pressure
+INC-10154,2025-04-16,Line-1,Day,Temp,24,36,0,0,1,0,0,0,0,0,92,80,78,Complacency
+INC-10155,2025-02-20,Line-4,Swing,Operator,6,46,0,0,0,0,0,0,0,0,75,73,94,Lack of training
+INC-10156,2025-03-20,Line-3,Day,Operator,19,18,0,1,0,0,0,0,0,0,94,37,91,Staffing
+INC-10157,2025-03-30,Line-1,Swing,Temp,1,35,0,0,1,0,0,0,0,0,71,81,68,Lack of training
+INC-10158,2025-01-14,Line-2,Night,Supervisor,10,32,0,0,0,0,1,0,0,0,91,85,79,Equipment failure
+INC-10159,2025-02-13,Line-2,Night,Operator,21,40,0,0,0,0,0,0,0,0,80,64,86,Lack of training
+INC-10160,2025-04-29,Line-2,Swing,Operator,0,35,0,0,1,0,0,0,0,0,65,96,63,Time pressure
+INC-10161,2025-02-06,Line-1,Swing,Maintenance,23,27,1,0,0,0,0,0,0,0,82,91,83,Equipment failure
+INC-10162,2025-04-22,Line-2,Swing,Operator,17,31,0,0,1,0,0,1,0,0,87,72,74,
+INC-10163,2025-02-06,Line-1,Night,Technician,24,26,1,0,0,0,0,1,0,0,61,73,93,
+INC-10164,2025-02-14,Line-1,Day,Temp,20,43,0,0,0,0,0,0,0,0,80,68,72,Lack of training
+INC-10165,2025-03-21,Line-1,Night,Operator,34,34,0,0,0,1,0,1,0,0,72,73,88,Complacency
+INC-10166,2025-03-10,Line-2,Day,Temp,19,51,0,0,0,0,0,0,0,0,80,61,71,Time pressure
+INC-10167,2025-02-27,Line-4,Day,Technician,12,33,1,0,0,0,0,0,1,1,56,84,63,Staffing
+INC-10168,2025-04-27,Line-1,Night,Temp,19,27,1,0,0,0,1,0,0,0,76,85,97,Time pressure
+INC-10169,2025-02-09,Line-1,Night,Temp,24,20,0,0,1,0,0,0,0,0,100,56,82,Equipment failure
+INC-10170,2025-03-04,Line-1,Day,Operator,18,18,0,0,0,0,0,0,0,0,70,66,64,Lack of training
+INC-10171,2025-03-25,Line-3,Swing,Technician,18,19,0,0,0,1,0,0,0,0,78,64,92,Lack of training
+INC-10172,2025-03-16,Line-2,Day,Temp,9,36,1,0,0,0,0,0,0,0,47,67,97,Lack of training
+INC-10173,2025-02-21,Line-3,Day,Operator,10,38,0,0,0,0,0,0,0,0,80,74,83,Time pressure
+INC-10174,2025-02-22,Line-3,Night,Operator,1,19,0,0,0,1,0,1,0,0,65,83,78,Lack of training
+INC-10175,2025-04-02,Line-1,Night,Operator,38,42,1,0,0,0,0,0,0,0,78,69,67,Equipment failure
+INC-10176,2025-04-03,Line-1,Day,Operator,3,29,0,0,0,0,1,0,0,0,89,75,80,Time pressure
+INC-10177,2025-03-16,Line-3,Day,Operator,9,35,0,1,0,0,0,0,0,0,79,52,88,Time pressure
+INC-10178,2025-02-17,Line-3,Swing,Temp,9,48,1,0,0,0,0,0,0,0,63,53,87,Staffing
+INC-10179,2025-02-23,Line-3,Swing,Technician,28,42,1,0,0,0,0,0,0,0,47,72,64,Lack of training
+INC-10180,2025-03-08,Line-4,Night,Maintenance,14,31,1,0,0,0,0,0,0,0,84,86,95,Lack of training
+INC-10181,2025-03-11,Line-3,Day,Operator,32,25,0,0,1,0,0,0,0,0,53,46,88,Lack of training
+INC-10182,2025-03-23,Line-3,Night,Supervisor,9,18,0,1,1,1,0,1,0,0,83,58,80,Equipment failure
+INC-10183,2025-03-03,Line-1,Night,Operator,21,27,0,0,0,0,0,0,1,2,81,84,84,Staffing
+INC-10184,2025-04-01,Line-4,Day,Supervisor,7,32,0,0,1,0,0,0,0,0,76,70,74,Time pressure
+INC-10185,2025-03-31,Line-1,Day,Technician,43,25,0,0,0,0,1,0,0,0,86,48,76,Complacency
+INC-10186,2025-04-17,Line-3,Night,Operator,3,32,1,1,0,1,0,0,0,0,44,35,82,Equipment failure
+INC-10187,2025-03-09,Line-1,Day,Supervisor,21,34,0,0,0,0,0,0,0,0,72,72,90,Time pressure
+INC-10188,2025-03-17,Line-3,Day,Maintenance,25,31,0,1,0,1,1,0,0,0,90,63,69,Complacency
+INC-10189,2025-03-05,Line-2,Day,Maintenance,22,28,0,0,0,0,0,0,0,0,64,79,72,Equipment failure
+INC-10190,2025-02-17,Line-4,Swing,Operator,15,35,1,0,0,0,0,0,0,0,61,84,67,Staffing
+INC-10191,2025-05-17,Line-1,Swing,Operator,16,37,0,0,0,0,0,0,0,0,88,75,94,Staffing
+INC-10192,2025-04-12,Line-1,Swing,Operator,18,24,1,0,0,0,0,0,0,0,56,58,65,Staffing
+INC-10193,2025-03-31,Line-2,Night,Operator,16,46,0,0,1,0,0,0,0,0,82,63,64,Time pressure
+INC-10194,2025-03-08,Line-1,Day,Operator,29,33,0,0,1,0,0,0,0,0,73,87,74,Complacency
+INC-10195,2025-02-16,Line-3,Swing,Operator,44,34,1,0,0,0,0,0,0,0,86,88,90,Staffing
+INC-10196,2025-04-06,Line-4,Swing,Operator,11,40,0,0,0,0,0,0,0,0,59,67,83,Lack of training
+INC-10197,2025-03-04,Line-1,Day,Temp,1,36,0,0,1,0,1,0,0,0,79,78,67,Lack of training
+INC-10198,2025-03-19,Line-3,Day,Technician,16,42,1,1,0,0,0,0,0,0,74,45,93,Lack of training
+INC-10199,2025-02-23,Line-4,Night,Operator,48,36,1,0,0,0,0,1,0,0,66,75,80,Time pressure
+INC-10200,2025-03-15,Line-1,Night,Supervisor,8,28,1,1,1,0,0,0,0,0,64,74,79,Lack of training
+INC-10201,2025-02-24,Line-2,Swing,Operator,37,37,0,0,0,0,0,0,0,0,87,86,82,Time pressure
+INC-10202,2025-02-25,Line-3,Swing,Operator,38,23,1,1,1,0,0,0,0,0,66,35,82,Lack of training
+INC-10203,2025-03-14,Line-1,Day,Technician,11,34,0,0,1,0,0,0,0,0,72,83,64,Complacency
+INC-10204,2025-02-05,Line-1,Day,Maintenance,24,33,0,0,0,0,0,0,0,0,83,60,61,Complacency
+INC-10205,2025-02-06,Line-4,Night,Technician,37,32,0,0,0,0,0,0,0,0,49,79,78,Complacency
+INC-10206,2025-02-19,Line-3,Swing,Operator,13,32,0,1,0,0,0,0,0,0,85,58,74,Time pressure
+INC-10207,2025-03-03,Line-1,Night,Maintenance,15,18,1,0,1,0,0,0,0,0,82,86,76,Complacency
+INC-10208,2025-04-02,Line-3,Night,Operator,11,29,0,0,0,0,0,0,0,0,70,63,67,Lack of training
+INC-10209,2025-03-04,Line-4,Night,Operator,5,34,1,1,0,0,0,0,0,0,57,54,81,Complacency
+INC-10210,2025-03-08,Line-2,Day,Supervisor,10,35,0,0,0,0,0,0,0,0,71,82,83,Time pressure
+INC-10211,2025-03-01,Line-4,Day,Operator,3,24,0,0,0,1,0,1,0,0,77,75,77,Staffing
+INC-10212,2025-03-17,Line-3,Night,Operator,18,45,0,0,0,1,0,0,0,0,66,74,70,Equipment failure
+INC-10213,2025-02-17,Line-3,Day,Temp,8,26,0,1,0,0,0,0,0,0,82,35,81,Equipment failure
+INC-10214,2025-03-05,Line-1,Swing,Technician,20,42,1,0,0,0,1,1,0,0,60,78,66,Equipment failure
+INC-10215,2025-03-19,Line-1,Swing,Operator,0,37,0,0,1,0,0,1,0,0,86,80,62,Equipment failure
+INC-10216,2025-03-14,Line-1,Swing,Supervisor,21,28,0,0,0,0,0,0,0,0,67,36,82,Time pressure
+INC-10217,2025-03-08,Line-2,Swing,Technician,28,49,0,0,0,0,1,1,0,0,80,64,75,
+INC-10218,2025-03-09,Line-2,Day,Operator,0,23,0,0,0,0,0,0,0,0,71,55,73,Equipment failure
+INC-10219,2025-03-22,Line-1,Day,Supervisor,22,42,0,0,0,0,1,0,0,0,84,70,87,Equipment failure
+INC-10220,2025-05-20,Line-2,Night,Operator,32,43,1,0,1,0,0,0,0,0,66,84,78,Complacency
+INC-10221,2025-02-18,Line-4,Day,Maintenance,3,27,1,1,1,0,0,0,0,0,51,50,65,Time pressure
+INC-10222,2025-05-21,Line-2,Night,Technician,38,46,1,1,1,0,0,0,0,0,44,53,64,Time pressure
+INC-10223,2025-02-17,Line-2,Swing,Temp,23,31,0,0,1,1,0,1,0,0,82,66,73,Equipment failure
+INC-10224,2025-01-26,Line-1,Day,Operator,9,36,0,0,0,0,0,1,0,0,79,68,100,Complacency
+INC-10225,2025-02-23,Line-1,Day,Operator,17,36,0,0,1,0,1,0,0,0,91,66,66,Lack of training
+INC-10226,2025-03-17,Line-3,Swing,Supervisor,24,32,0,0,1,0,0,0,0,0,70,94,72,Lack of training
+INC-10227,2025-05-08,Line-4,Day,Operator,18,41,0,1,0,0,0,0,0,0,84,54,83,Time pressure
+INC-10228,2025-02-16,Line-2,Day,Supervisor,24,41,0,0,0,1,0,1,0,0,72,90,87,Complacency
+INC-10229,2025-03-22,Line-1,Day,Temp,6,18,0,0,0,0,0,1,0,0,79,85,87,Complacency
+INC-10230,2025-02-08,Line-1,Night,Maintenance,20,45,1,0,1,0,1,0,0,0,81,88,65,Lack of training
+INC-10231,2025-05-07,Line-4,Day,Temp,1,19,0,0,0,1,0,0,0,0,79,100,90,
+INC-10232,2025-04-12,Line-1,Day,Temp,16,43,1,0,0,0,0,0,0,0,64,87,79,Lack of training
+INC-10233,2025-02-25,Line-2,Night,Operator,7,44,0,0,0,1,0,0,0,0,83,66,54,Equipment failure
+INC-10234,2025-02-01,Line-2,Day,Operator,9,24,0,0,0,0,0,0,0,0,80,73,85,Complacency
+INC-10235,2025-04-19,Line-1,Swing,Technician,32,30,0,0,1,0,0,0,0,0,94,78,86,Time pressure
+INC-10236,2025-03-05,Line-1,Night,Operator,31,24,1,0,0,0,0,0,0,0,58,73,94,Lack of training
+INC-10237,2025-04-15,Line-2,Day,Technician,25,32,0,0,0,0,0,0,0,0,85,55,78,Time pressure
+INC-10238,2025-03-08,Line-2,Swing,Operator,4,31,1,0,0,0,0,0,0,0,69,81,86,Lack of training
+INC-10239,2025-03-09,Line-1,Swing,Maintenance,14,41,0,0,0,0,0,0,0,0,100,74,63,Time pressure
+INC-10240,2025-02-25,Line-2,Night,Maintenance,32,45,0,1,0,1,0,0,0,0,85,60,78,Equipment failure
+INC-10241,2025-03-26,Line-2,Day,Operator,19,46,0,0,0,0,0,0,1,1,73,60,78,Staffing
+INC-10242,2025-03-11,Line-3,Day,Technician,45,28,0,0,0,0,0,0,0,0,60,77,80,Complacency
+INC-10243,2025-03-22,Line-4,Swing,Operator,22,32,0,0,0,0,0,0,0,0,73,58,95,Lack of training
+INC-10244,2025-02-04,Line-2,Day,Maintenance,20,18,0,0,0,1,0,1,0,0,85,89,84,Staffing
+INC-10245,2025-04-16,Line-3,Night,Technician,14,26,1,0,1,0,0,0,1,1,76,82,69,Time pressure
+INC-10246,2025-04-26,Line-2,Night,Maintenance,19,42,1,0,1,0,1,0,1,1,59,82,69,Lack of training
+INC-10247,2025-03-11,Line-1,Night,Supervisor,16,48,0,0,0,1,0,0,0,0,69,56,80,Equipment failure
+INC-10248,2025-05-16,Line-3,Night,Operator,26,22,1,0,0,0,1,0,1,3,76,70,88,Staffing
+INC-10249,2025-05-04,Line-1,Day,Operator,29,28,0,0,0,0,0,0,0,0,79,74,64,Lack of training
+INC-10250,2025-03-26,Line-3,Swing,Operator,8,33,0,0,0,0,1,0,0,0,72,73,73,Lack of training
+INC-10251,2025-04-19,Line-3,Day,Operator,2,36,0,0,0,0,0,1,0,0,62,80,82,Lack of training
+INC-10252,2025-04-08,Line-2,Swing,Temp,0,26,0,0,1,0,0,0,1,1,71,92,61,Equipment failure
+INC-10253,2025-01-31,Line-3,Day,Operator,24,37,0,0,0,0,0,0,0,0,62,62,80,Lack of training
+INC-10254,2025-03-01,Line-3,Night,Operator,4,29,0,0,1,1,0,0,0,0,74,47,64,Time pressure
+INC-10255,2025-03-28,Line-2,Swing,Supervisor,0,33,1,0,0,0,0,0,0,0,65,78,98,Complacency
+INC-10256,2025-04-29,Line-2,Night,Technician,22,38,1,0,0,0,0,0,0,0,74,72,82,Equipment failure
+INC-10257,2025-02-07,Line-1,Night,Operator,47,34,1,0,0,0,0,1,0,0,72,55,98,Time pressure
+INC-10258,2025-02-01,Line-3,Night,Maintenance,17,30,0,0,1,1,0,0,0,0,81,86,73,Complacency
+INC-10259,2025-03-07,Line-3,Day,Temp,28,33,0,0,1,0,0,0,0,0,61,67,75,Complacency
+INC-10260,2025-01-27,Line-3,Swing,Maintenance,18,33,0,0,0,0,0,0,0,0,74,52,98,Staffing
+INC-10261,2025-03-06,Line-1,Day,Maintenance,16,30,0,0,0,1,0,0,0,0,83,71,91,Complacency
+INC-10262,2025-03-18,Line-1,Day,Operator,29,31,0,0,0,0,0,0,0,0,84,76,81,Equipment failure
+INC-10263,2025-02-15,Line-2,Night,Maintenance,14,48,1,0,0,0,0,0,1,1,56,89,78,Complacency
+INC-10264,2025-03-07,Line-4,Day,Operator,21,39,1,0,0,0,0,0,0,0,62,84,70,Time pressure
+INC-10265,2025-04-05,Line-2,Night,Technician,21,31,0,1,0,0,0,0,0,0,82,64,83,Complacency
+INC-10266,2025-02-23,Line-3,Day,Operator,9,40,0,0,0,0,0,1,0,0,76,57,92,Equipment failure
+INC-10267,2025-02-18,Line-2,Day,Operator,29,30,0,1,1,0,0,1,0,0,74,58,86,Complacency
+INC-10268,2025-03-05,Line-4,Night,Operator,15,44,0,0,1,0,0,0,0,0,86,75,82,Lack of training
+INC-10269,2025-02-13,Line-4,Night,Operator,8,37,1,1,0,0,0,0,0,0,50,73,66,Lack of training
+INC-10270,2025-05-12,Line-4,Swing,Operator,24,33,0,0,1,0,0,0,0,0,83,76,62,Complacency
+INC-10271,2025-03-09,Line-2,Night,Operator,7,38,1,0,0,0,0,0,0,0,66,83,79,Staffing
+INC-10272,2025-02-20,Line-1,Day,Operator,18,19,0,0,0,0,0,0,0,0,70,53,73,Lack of training
+INC-10273,2025-03-14,Line-3,Day,Operator,17,23,0,0,0,0,0,0,0,0,71,66,71,Lack of training
+INC-10274,2025-03-05,Line-2,Night,Maintenance,31,23,0,0,1,0,0,0,1,1,91,87,57,Lack of training
+INC-10275,2025-03-03,Line-2,Day,Temp,23,35,0,0,0,0,0,0,0,0,88,71,81,Complacency
+INC-10276,2025-02-23,Line-3,Day,Operator,17,49,0,1,0,0,0,1,0,0,84,35,90,Staffing
+INC-10277,2025-02-22,Line-3,Day,Temp,27,54,0,0,1,0,0,0,0,0,88,80,58,Lack of training
+INC-10278,2025-02-04,Line-2,Swing,Operator,34,39,0,0,0,1,0,0,0,0,80,78,74,Time pressure
+INC-10279,2025-04-19,Line-1,Day,Temp,24,38,1,0,1,0,0,0,0,0,48,89,56,Lack of training
+INC-10280,2025-03-24,Line-1,Night,Supervisor,18,18,0,0,0,1,0,0,0,0,71,85,80,Equipment failure
+INC-10281,2025-03-17,Line-1,Day,Operator,2,29,0,0,0,0,0,0,0,0,60,62,76,Complacency
+INC-10282,2025-03-05,Line-2,Swing,Technician,5,26,0,0,0,0,0,0,0,0,90,60,93,Lack of training
+INC-10283,2025-02-14,Line-1,Swing,Temp,14,28,0,0,0,0,0,0,0,0,70,75,86,Complacency
+INC-10284,2025-02-18,Line-3,Day,Maintenance,10,32,1,0,1,1,0,0,0,0,66,65,72,Complacency
+INC-10285,2025-02-06,Line-3,Night,Operator,15,29,0,0,0,0,1,0,0,0,65,68,77,Lack of training
+INC-10286,2025-02-21,Line-4,Swing,Operator,18,18,0,0,0,1,0,0,1,1,79,80,78,Lack of training
+INC-10287,2025-02-12,Line-1,Night,Operator,24,40,0,0,0,0,0,0,0,0,76,77,76,Complacency
+INC-10288,2025-05-01,Line-4,Day,Technician,17,24,0,0,0,1,0,0,0,0,74,53,71,Time pressure
+INC-10289,2025-04-03,Line-3,Night,Maintenance,23,36,0,1,0,1,0,0,0,0,82,71,87,Lack of training
+INC-10290,2025-03-10,Line-2,Swing,Supervisor,18,52,1,0,0,0,0,0,0,0,73,54,74,Complacency
+INC-10291,2025-02-16,Line-3,Night,Operator,0,25,0,0,1,0,0,0,0,0,89,70,72,Time pressure
+INC-10292,2025-02-13,Line-4,Night,Operator,6,18,0,0,0,0,0,0,0,0,60,91,100,Complacency
+INC-10293,2025-03-03,Line-2,Swing,Operator,16,31,0,0,1,0,0,0,0,0,78,75,59,Lack of training
+INC-10294,2025-04-04,Line-4,Day,Operator,3,43,0,0,0,0,0,0,0,0,77,62,95,Staffing
+INC-10295,2025-02-06,Line-4,Night,Operator,25,51,1,0,0,0,0,1,0,0,71,73,79,Time pressure
+INC-10296,2025-03-24,Line-1,Swing,Operator,36,22,0,0,0,0,0,0,0,0,78,62,87,Lack of training
+INC-10297,2025-02-21,Line-3,Night,Temp,32,38,1,0,0,0,1,1,0,0,69,55,76,Lack of training
+INC-10298,2025-02-24,Line-3,Day,Supervisor,15,29,1,0,0,0,0,0,0,0,64,75,89,Time pressure
+INC-10299,2025-03-09,Line-1,Night,Maintenance,35,33,0,1,1,0,0,0,0,0,76,61,69,Equipment failure
+INC-10300,2025-02-17,Line-3,Day,Operator,19,57,0,0,0,1,0,0,0,0,76,62,85,Lack of training
+INC-10301,2025-03-02,Line-4,Night,Operator,13,20,0,1,0,0,0,0,1,3,74,61,77,Time pressure
+INC-10302,2025-02-15,Line-4,Day,Technician,10,36,0,0,1,0,0,0,0,0,63,79,50,Lack of training
+INC-10303,2025-02-22,Line-1,Day,Maintenance,14,38,0,0,0,0,0,0,0,0,80,55,57,Equipment failure
+INC-10304,2025-03-30,Line-4,Day,Operator,13,43,0,0,1,0,0,0,0,0,81,83,87,Equipment failure
+INC-10305,2025-03-11,Line-2,Day,Technician,20,34,0,0,0,0,0,1,0,0,56,45,86,Complacency
+INC-10306,2025-03-30,Line-1,Day,Operator,19,36,0,0,0,0,0,0,0,0,96,63,64,Lack of training
+INC-10307,2025-02-20,Line-1,Night,Maintenance,18,30,1,1,0,0,0,0,0,0,68,64,69,Time pressure
+INC-10308,2025-03-24,Line-2,Day,Supervisor,23,36,0,0,0,0,1,0,0,0,68,93,71,Time pressure
+INC-10309,2025-02-02,Line-1,Day,Maintenance,32,30,0,0,0,1,0,1,0,0,53,67,73,Lack of training
+INC-10310,2025-03-09,Line-1,Swing,Operator,29,39,1,0,0,0,0,0,0,0,66,62,65,Complacency
+INC-10311,2025-03-26,Line-4,Night,Maintenance,0,30,0,0,1,0,0,0,0,0,69,58,56,Equipment failure
+INC-10312,2025-02-02,Line-3,Swing,Operator,0,37,0,1,0,0,0,0,0,0,54,51,78,Time pressure
+INC-10313,2025-02-21,Line-2,Swing,Operator,29,33,0,0,0,1,0,0,0,0,67,82,70,Complacency
+INC-10314,2025-03-09,Line-3,Day,Operator,1,44,0,0,0,0,0,0,0,0,76,64,74,
+INC-10315,2025-04-07,Line-3,Day,Operator,15,33,0,0,0,0,0,0,0,0,86,59,86,Lack of training
+INC-10316,2025-02-22,Line-1,Day,Technician,3,18,0,0,0,0,0,0,0,0,75,67,86,Equipment failure
+INC-10317,2025-03-23,Line-4,Day,Maintenance,0,45,0,0,0,1,0,0,0,0,68,85,91,Lack of training
+INC-10318,2025-04-22,Line-3,Swing,Temp,24,25,0,1,0,1,0,0,0,0,80,45,84,Equipment failure
+INC-10319,2025-03-24,Line-3,Day,Operator,27,28,1,0,0,0,0,0,1,1,68,80,86,Staffing
+INC-10320,2025-03-03,Line-1,Night,Operator,11,28,1,0,0,0,0,0,0,0,77,60,84,Time pressure
+INC-10321,2025-03-18,Line-1,Day,Operator,0,46,0,0,1,0,0,0,0,0,62,88,68,Complacency
+INC-10322,2025-02-22,Line-1,Swing,Technician,11,18,0,0,0,0,0,0,0,0,74,76,89,Lack of training
+INC-10323,2025-03-10,Line-1,Swing,Operator,22,62,0,0,1,0,0,1,0,0,62,66,71,Lack of training
+INC-10324,2025-03-04,Line-1,Night,Maintenance,0,43,0,0,0,0,0,1,0,0,74,93,67,Complacency
+INC-10325,2025-03-17,Line-3,Night,Operator,20,36,0,0,0,0,0,0,0,0,69,100,85,Time pressure
+INC-10326,2025-02-26,Line-1,Night,Maintenance,17,33,0,0,0,1,0,0,0,0,79,80,95,Time pressure
+INC-10327,2025-03-19,Line-2,Night,Maintenance,24,36,0,0,1,1,0,0,0,0,70,59,64,Time pressure
+INC-10328,2025-02-26,Line-1,Night,Operator,19,38,0,0,0,0,0,1,0,0,76,64,80,Complacency
+INC-10329,2025-04-02,Line-1,Day,Supervisor,6,39,1,0,0,0,0,1,0,0,73,81,73,Time pressure
+INC-10330,2025-02-28,Line-2,Swing,Operator,32,39,0,0,0,0,0,1,0,0,86,64,84,Staffing
+INC-10331,2025-01-27,Line-1,Swing,Operator,16,34,0,0,0,0,0,0,0,0,74,75,96,Equipment failure
+INC-10332,2025-02-13,Line-1,Day,Operator,17,32,1,0,0,0,0,0,1,2,44,73,91,Lack of training
+INC-10333,2025-03-09,Line-2,Swing,Maintenance,6,32,1,0,1,0,0,1,0,0,88,83,74,Lack of training
+INC-10334,2025-04-30,Line-1,Day,Operator,12,32,1,0,1,0,0,0,0,0,46,85,58,Equipment failure
+INC-10335,2025-04-01,Line-2,Night,Temp,7,44,1,0,1,0,0,0,0,0,48,73,59,Complacency
+INC-10336,2025-01-25,Line-3,Day,Temp,15,39,0,0,1,0,0,0,0,0,67,74,78,Time pressure
+INC-10337,2025-02-05,Line-2,Day,Operator,38,18,0,0,0,1,0,1,0,0,84,68,70,Time pressure
+INC-10338,2025-04-11,Line-1,Night,Operator,1,39,0,0,0,0,0,0,0,0,95,52,75,Time pressure
+INC-10339,2025-03-26,Line-2,Day,Operator,0,35,0,0,0,0,0,0,0,0,79,81,77,Complacency
+INC-10340,2025-05-25,Line-1,Day,Supervisor,35,33,1,0,1,0,0,0,0,0,76,46,77,Lack of training
+INC-10341,2025-02-25,Line-1,Day,Maintenance,15,30,0,1,1,0,0,0,0,0,66,52,74,Equipment failure
+INC-10342,2025-02-17,Line-3,Swing,Operator,9,44,0,1,0,0,0,0,0,0,85,63,76,Lack of training
+INC-10343,2025-03-10,Line-3,Night,Temp,30,42,1,0,1,0,1,0,0,0,55,86,74,Lack of training
+INC-10344,2025-02-25,Line-1,Night,Operator,10,27,1,0,0,1,0,1,0,0,55,80,80,Lack of training
+INC-10345,2025-04-08,Line-4,Night,Maintenance,39,37,0,1,1,0,0,0,0,0,87,57,83,Equipment failure
+INC-10346,2025-02-24,Line-3,Swing,Operator,26,25,0,0,1,0,0,0,0,0,81,68,64,Staffing
+INC-10347,2025-03-01,Line-3,Day,Maintenance,12,21,0,0,1,0,0,0,0,0,80,88,76,Time pressure
+INC-10348,2025-02-14,Line-3,Swing,Temp,43,28,0,0,0,0,0,0,0,0,79,56,75,Complacency
+INC-10349,2025-03-30,Line-1,Day,Supervisor,10,41,1,0,0,0,0,0,0,0,77,63,78,Equipment failure
+INC-10350,2025-02-15,Line-1,Night,Operator,26,42,1,0,0,0,0,0,0,0,64,55,98,Lack of training
+INC-10351,2025-03-19,Line-4,Day,Temp,21,38,1,0,0,0,0,0,0,0,74,85,90,Equipment failure
+INC-10352,2025-05-08,Line-1,Swing,Technician,33,40,0,0,0,0,0,1,0,0,81,76,98,Staffing
+INC-10353,2025-01-31,Line-3,Night,Operator,36,38,1,0,0,0,0,0,1,2,52,59,83,Time pressure
+INC-10354,2025-04-24,Line-3,Night,Technician,18,28,0,0,0,0,0,0,0,0,79,59,87,Lack of training
+INC-10355,2025-03-16,Line-3,Day,Operator,8,37,1,0,0,0,0,0,0,0,51,92,70,Lack of training
+INC-10356,2025-02-11,Line-2,Night,Technician,23,41,1,0,0,0,0,0,1,1,63,81,82,Equipment failure
+INC-10357,2025-03-11,Line-1,Night,Supervisor,9,40,1,0,0,0,0,0,0,0,49,67,56,Time pressure
+INC-10358,2025-03-29,Line-2,Day,Maintenance,42,44,0,1,0,0,0,0,0,0,68,50,76,Staffing
+INC-10359,2025-02-18,Line-3,Day,Temp,19,40,0,0,1,0,0,0,0,0,72,66,71,Lack of training
+INC-10360,2025-03-21,Line-2,Night,Operator,13,37,0,0,1,1,0,0,0,0,57,86,95,Time pressure
+INC-10361,2025-04-27,Line-2,Night,Temp,20,43,1,1,0,0,0,0,1,2,68,42,81,Time pressure
+INC-10362,2025-02-24,Line-3,Swing,Operator,1,33,0,0,0,0,0,0,0,0,73,70,91,Lack of training
+INC-10363,2025-02-14,Line-3,Night,Supervisor,6,26,0,0,1,0,0,0,0,0,65,75,71,Equipment failure
+INC-10364,2025-03-05,Line-1,Day,Maintenance,32,32,1,0,1,0,0,0,0,0,58,71,71,Complacency
+INC-10365,2025-03-10,Line-3,Swing,Operator,10,27,0,1,0,0,0,0,0,0,70,57,90,Lack of training
+INC-10366,2025-04-10,Line-1,Swing,Temp,5,27,0,1,1,0,0,0,0,0,67,69,61,Lack of training
+INC-10367,2025-03-04,Line-1,Day,Operator,24,32,0,0,0,0,1,0,0,0,84,83,76,Equipment failure
+INC-10368,2025-02-26,Line-4,Swing,Operator,32,26,0,0,0,1,0,1,0,0,76,88,86,Equipment failure
+INC-10369,2025-02-13,Line-2,Night,Technician,26,31,0,0,0,0,0,0,0,0,92,81,79,Equipment failure
+INC-10370,2025-02-02,Line-3,Day,Technician,29,18,0,0,1,0,0,0,0,0,80,53,67,Lack of training
+INC-10371,2025-02-08,Line-2,Swing,Supervisor,8,35,0,0,0,1,0,0,0,0,80,81,93,Time pressure
+INC-10372,2025-02-08,Line-1,Day,Technician,0,34,0,0,1,0,0,0,0,0,65,77,62,Staffing
+INC-10373,2025-03-02,Line-3,Night,Maintenance,36,26,0,0,0,0,0,0,0,0,80,48,96,Lack of training
+INC-10374,2025-02-04,Line-1,Day,Technician,14,39,0,0,0,0,0,1,1,2,93,79,82,Lack of training
+INC-10375,2025-03-07,Line-1,Day,Operator,14,42,0,0,0,0,0,0,0,0,66,70,79,Complacency
+INC-10376,2025-05-07,Line-2,Day,Operator,33,19,0,0,1,0,0,0,0,0,84,88,73,Time pressure
+INC-10377,2025-04-11,Line-4,Day,Maintenance,24,27,0,0,0,0,0,0,0,0,71,85,55,Time pressure
+INC-10378,2025-03-01,Line-1,Day,Operator,23,27,0,0,0,0,0,0,0,0,79,73,81,Equipment failure
+INC-10379,2025-02-11,Line-1,Swing,Operator,43,25,1,0,1,0,0,0,0,0,69,75,71,Lack of training
+INC-10380,2025-06-07,Line-2,Day,Operator,10,41,0,0,1,0,1,0,0,0,69,67,81,Complacency
+INC-10381,2025-03-10,Line-2,Day,Temp,29,32,0,0,0,0,0,0,0,0,87,70,80,Time pressure
+INC-10382,2025-03-13,Line-3,Swing,Maintenance,18,31,0,1,0,0,0,0,1,3,88,59,95,
+INC-10383,2025-03-05,Line-3,Day,Technician,21,18,0,0,0,1,0,1,0,0,86,54,65,
+INC-10384,2025-03-07,Line-1,Swing,Supervisor,36,39,0,0,0,0,0,0,0,0,60,70,65,Time pressure
+INC-10385,2025-02-23,Line-2,Night,Operator,24,22,0,0,0,1,0,0,0,0,63,72,66,Time pressure
+INC-10386,2025-03-02,Line-4,Night,Technician,24,34,0,0,1,0,0,0,0,0,56,79,89,Time pressure
+INC-10387,2025-04-24,Line-3,Night,Operator,30,36,0,0,0,0,0,0,0,0,80,72,76,Staffing
+INC-10388,2025-04-15,Line-4,Day,Operator,13,46,1,0,1,0,0,1,0,0,72,69,78,Complacency
+INC-10389,2025-01-27,Line-1,Day,Operator,7,22,0,0,0,0,0,0,0,0,66,55,75,Lack of training
+INC-10390,2025-02-06,Line-3,Day,Technician,5,18,1,0,1,0,0,0,0,0,53,49,57,Lack of training
+INC-10391,2025-02-18,Line-4,Day,Operator,0,35,1,0,0,0,0,0,0,0,63,74,69,Lack of training
+INC-10392,2025-04-04,Line-1,Day,Operator,42,50,0,0,1,1,0,1,0,0,87,53,64,
+INC-10393,2025-04-16,Line-1,Day,Maintenance,4,45,0,1,0,0,0,0,0,0,71,68,81,Equipment failure
+INC-10394,2025-03-29,Line-2,Day,Operator,15,35,0,0,0,1,0,0,0,0,69,97,97,Staffing
+INC-10395,2025-02-11,Line-2,Day,Maintenance,14,29,0,0,0,0,0,0,0,0,80,65,75,Equipment failure
+INC-10396,2025-02-24,Line-1,Swing,Operator,21,41,0,0,1,1,0,0,0,0,71,73,79,Lack of training
+INC-10397,2025-03-22,Line-1,Day,Operator,27,25,0,0,1,0,0,0,0,0,100,62,64,Time pressure
+INC-10398,2025-03-02,Line-1,Swing,Technician,28,38,0,0,0,0,1,0,0,0,69,64,61,Staffing
+INC-10399,2025-02-27,Line-1,Night,Operator,11,38,0,0,1,0,0,0,0,0,91,69,40,Equipment failure
+INC-10400,2025-02-27,Line-1,Swing,Temp,15,43,1,0,0,0,0,1,0,0,65,62,72,Time pressure
+INC-10401,2025-04-12,Line-4,Swing,Temp,21,58,0,0,1,0,0,0,0,0,86,90,58,Equipment failure
+INC-10402,2025-03-25,Line-3,Day,Technician,15,37,0,1,0,1,1,0,0,0,64,74,66,Time pressure
+INC-10403,2025-02-28,Line-2,Night,Technician,37,29,0,1,0,0,0,1,0,0,71,54,85,Equipment failure
+INC-10404,2025-03-17,Line-1,Night,Temp,23,33,0,0,1,0,0,1,0,0,67,74,87,Time pressure
+INC-10405,2025-02-09,Line-3,Night,Maintenance,26,18,1,0,0,0,0,0,0,0,77,79,72,Lack of training
+INC-10406,2025-02-24,Line-4,Day,Operator,25,27,0,0,0,0,0,1,0,0,83,86,88,Time pressure
+INC-10407,2025-04-08,Line-1,Day,Supervisor,32,30,0,0,1,0,0,0,0,0,88,73,74,Staffing
+INC-10408,2025-02-04,Line-3,Night,Maintenance,20,29,0,0,0,0,0,0,0,0,74,79,79,Time pressure
+INC-10409,2025-03-25,Line-3,Day,Technician,2,35,0,1,0,0,0,0,0,0,65,59,82,Lack of training
+INC-10410,2025-01-27,Line-1,Swing,Maintenance,22,26,0,1,0,0,0,0,0,0,85,55,84,Lack of training
+INC-10411,2025-05-01,Line-3,Day,Technician,10,44,0,0,0,0,0,0,0,0,62,41,89,Lack of training
+INC-10412,2025-02-23,Line-3,Swing,Technician,11,34,0,0,1,1,0,0,0,0,94,50,80,Complacency
+INC-10413,2025-03-19,Line-2,Night,Maintenance,25,33,0,0,1,0,0,0,0,0,68,56,74,Lack of training
+INC-10414,2025-03-11,Line-2,Swing,Operator,32,31,0,0,0,1,0,0,0,0,73,95,66,Time pressure
+INC-10415,2025-03-12,Line-3,Swing,Technician,18,35,0,0,1,1,0,1,0,0,89,59,77,Equipment failure
+INC-10416,2025-03-16,Line-2,Day,Technician,21,41,0,0,1,0,0,0,0,0,88,69,85,Lack of training
+INC-10417,2025-02-01,Line-4,Night,Operator,38,26,1,0,0,0,0,1,0,0,62,81,80,Time pressure
+INC-10418,2025-03-13,Line-3,Swing,Operator,20,28,0,0,0,0,0,0,0,0,72,91,51,Lack of training
+INC-10419,2025-03-04,Line-2,Day,Operator,49,31,0,0,0,0,0,0,0,0,81,84,88,Lack of training
+INC-10420,2025-02-23,Line-2,Swing,Operator,24,21,0,0,1,0,0,0,0,0,70,73,87,Time pressure
+INC-10421,2025-02-18,Line-4,Day,Operator,0,26,0,0,0,0,0,0,0,0,72,65,75,Equipment failure
+INC-10422,2025-03-13,Line-1,Night,Temp,27,29,0,0,0,0,0,0,0,0,77,86,86,Time pressure
+INC-10423,2025-02-14,Line-4,Day,Maintenance,22,41,0,0,0,0,0,0,0,0,80,98,85,Time pressure
+INC-10424,2025-04-07,Line-2,Swing,Operator,33,36,1,0,0,0,0,0,0,0,77,47,78,Lack of training
+INC-10425,2025-03-21,Line-2,Day,Operator,26,35,0,0,0,0,0,0,0,0,100,79,78,Equipment failure
+INC-10426,2025-03-15,Line-4,Day,Operator,16,41,0,0,0,1,1,0,0,0,84,67,78,Time pressure
+INC-10427,2025-04-06,Line-2,Day,Maintenance,3,32,0,0,0,1,0,0,0,0,74,80,83,Lack of training
+INC-10428,2025-01-30,Line-3,Night,Maintenance,15,37,0,0,0,0,0,0,0,0,97,75,83,Staffing
+INC-10429,2025-02-08,Line-4,Day,Operator,7,33,1,0,0,0,0,1,1,1,79,54,82,Staffing
+INC-10430,2025-03-22,Line-4,Day,Temp,11,36,0,0,0,0,0,0,0,0,77,74,79,Complacency
+INC-10431,2025-02-19,Line-2,Swing,Maintenance,25,28,0,0,0,0,0,0,0,0,68,76,76,Lack of training
+INC-10432,2025-02-22,Line-2,Night,Operator,38,18,1,0,0,0,0,0,0,0,77,80,79,Time pressure
+INC-10433,2025-02-06,Line-1,Day,Operator,22,32,0,0,0,0,0,0,0,0,77,82,78,Equipment failure
+INC-10434,2025-02-14,Line-1,Night,Maintenance,3,46,0,0,0,0,0,0,0,0,80,76,77,Time pressure
+INC-10435,2025-04-08,Line-4,Swing,Maintenance,23,42,1,0,0,1,0,0,0,0,61,64,92,Complacency
+INC-10436,2025-03-22,Line-1,Night,Operator,32,42,0,0,1,0,0,0,0,0,71,61,75,Equipment failure
+INC-10437,2025-03-13,Line-2,Night,Operator,10,45,1,0,0,0,0,0,0,0,75,80,85,Lack of training
+INC-10438,2025-02-22,Line-4,Night,Temp,16,34,0,0,1,0,0,0,0,0,83,80,71,Complacency
+INC-10439,2025-03-11,Line-3,Night,Operator,18,35,1,0,0,0,0,0,0,0,63,67,85,Lack of training
+INC-10440,2025-04-11,Line-4,Day,Operator,8,28,0,0,0,0,1,0,0,0,84,48,77,Complacency
+INC-10441,2025-02-20,Line-4,Night,Operator,25,31,0,0,1,1,0,0,1,2,60,81,54,
+INC-10442,2025-03-07,Line-1,Day,Operator,16,39,0,0,0,0,0,0,0,0,70,74,66,Complacency
+INC-10443,2025-05-04,Line-2,Night,Technician,23,44,0,0,0,0,0,0,0,0,84,79,83,Lack of training
+INC-10444,2025-03-28,Line-3,Day,Operator,7,32,0,0,0,1,0,0,0,0,71,58,74,Staffing
+INC-10445,2025-02-23,Line-3,Day,Operator,12,29,0,0,1,0,0,0,0,0,77,79,77,Time pressure
+INC-10446,2025-03-26,Line-3,Day,Maintenance,26,34,0,0,0,0,0,0,0,0,97,70,77,Staffing
+INC-10447,2025-02-03,Line-3,Night,Temp,13,39,1,1,1,0,0,0,0,0,68,60,49,Lack of training
+INC-10448,2025-03-06,Line-2,Day,Maintenance,38,21,0,0,0,0,0,0,0,0,85,76,73,Lack of training
+INC-10449,2025-03-26,Line-3,Day,Operator,13,18,0,0,1,0,0,0,0,0,55,77,86,Time pressure
+INC-10450,2025-03-18,Line-2,Swing,Temp,20,29,0,1,0,0,1,0,0,0,88,55,66,Complacency
+INC-10451,2025-03-25,Line-3,Day,Technician,29,23,1,0,0,0,0,1,0,0,45,74,75,Staffing
+INC-10452,2025-04-01,Line-1,Night,Maintenance,0,29,0,0,0,1,0,0,0,0,77,98,66,Complacency
+INC-10453,2025-03-21,Line-4,Swing,Supervisor,0,32,0,0,1,1,0,0,0,0,62,66,61,Complacency
+INC-10454,2025-03-20,Line-1,Day,Temp,0,29,0,0,0,0,0,0,0,0,67,92,73,Time pressure
+INC-10455,2025-03-14,Line-2,Day,Operator,33,47,1,0,1,1,0,0,0,0,52,57,69,Equipment failure
+INC-10456,2025-02-12,Line-3,Day,Temp,11,36,1,0,0,0,0,0,0,0,58,73,93,Time pressure
+INC-10457,2025-04-08,Line-2,Swing,Temp,48,36,1,0,1,0,1,0,0,0,59,74,66,Lack of training
+INC-10458,2025-03-07,Line-2,Swing,Operator,11,39,1,0,0,0,0,0,0,0,57,68,72,Time pressure
+INC-10459,2025-03-27,Line-3,Night,Operator,20,23,0,0,0,0,0,1,0,0,70,83,71,Equipment failure
+INC-10460,2025-04-04,Line-2,Swing,Operator,36,43,1,0,0,0,1,0,0,0,61,75,88,Complacency
+INC-10461,2025-02-24,Line-2,Day,Operator,42,33,0,0,0,0,0,0,0,0,72,56,82,Equipment failure
+INC-10462,2025-02-26,Line-3,Night,Supervisor,42,40,1,0,0,0,0,1,0,0,73,50,83,Lack of training
+INC-10463,2025-02-28,Line-1,Swing,Technician,32,24,0,0,1,0,0,0,0,0,75,67,73,Staffing
+INC-10464,2025-04-15,Line-3,Day,Operator,30,20,1,1,0,0,0,0,0,0,76,43,84,Lack of training
+INC-10465,2025-02-16,Line-3,Night,Operator,25,41,1,0,0,1,0,0,0,0,74,64,72,Staffing
+INC-10466,2025-04-22,Line-1,Swing,Temp,27,37,1,0,0,0,0,0,0,0,58,89,77,Equipment failure
+INC-10467,2025-03-13,Line-2,Swing,Temp,11,25,0,0,0,0,0,0,0,0,65,72,81,Lack of training
+INC-10468,2025-03-15,Line-2,Day,Operator,8,26,0,1,0,0,0,0,0,0,85,58,74,Lack of training
+INC-10469,2025-04-03,Line-3,Swing,Supervisor,17,44,0,0,0,0,0,0,0,0,83,84,94,Time pressure
+INC-10470,2025-03-10,Line-2,Day,Maintenance,15,23,0,0,0,0,0,0,0,0,84,88,88,Lack of training
+INC-10471,2025-04-09,Line-4,Day,Operator,12,48,0,0,0,0,0,0,0,0,75,67,83,Time pressure
+INC-10472,2025-02-24,Line-4,Day,Technician,26,25,0,0,0,1,0,0,0,0,79,65,71,Equipment failure
+INC-10473,2025-04-21,Line-3,Night,Supervisor,29,39,0,1,0,0,0,0,0,0,73,39,81,Lack of training
+INC-10474,2025-02-25,Line-3,Day,Operator,19,31,0,0,0,0,0,0,0,0,79,70,81,Lack of training
+INC-10475,2025-04-22,Line-2,Night,Operator,35,39,0,0,0,1,0,0,0,0,79,62,76,Complacency
+INC-10476,2025-02-26,Line-4,Day,Temp,4,29,1,0,1,0,0,1,0,0,69,74,67,Lack of training
+INC-10477,2025-03-01,Line-2,Day,Temp,15,32,0,0,0,1,0,0,0,0,74,72,77,Lack of training
+INC-10478,2025-02-13,Line-2,Day,Technician,9,34,0,0,0,0,1,1,0,0,67,64,69,Time pressure
+INC-10479,2025-02-18,Line-2,Swing,Maintenance,0,24,0,0,1,0,0,0,0,0,65,80,56,Complacency
+INC-10480,2025-03-07,Line-2,Swing,Technician,17,40,0,0,1,0,1,1,0,0,64,72,81,Staffing
+INC-10481,2025-03-14,Line-3,Day,Maintenance,16,29,0,0,0,0,0,0,1,2,77,51,75,Time pressure
+INC-10482,2025-04-06,Line-3,Day,Temp,36,31,0,0,0,0,0,0,0,0,72,100,91,Equipment failure
+INC-10483,2025-03-03,Line-4,Night,Temp,25,25,1,0,1,1,0,1,0,0,72,66,74,Staffing
+INC-10484,2025-02-11,Line-4,Swing,Maintenance,5,18,1,0,0,0,0,0,0,0,67,54,76,Complacency
+INC-10485,2025-03-19,Line-3,Swing,Operator,40,32,1,0,0,0,0,0,0,0,60,48,100,Time pressure
+INC-10486,2025-03-13,Line-3,Swing,Operator,32,55,0,1,0,0,0,0,0,0,78,79,84,Time pressure
+INC-10487,2025-03-22,Line-4,Day,Operator,24,41,0,1,0,0,0,0,0,0,89,61,76,Equipment failure
+INC-10488,2025-02-21,Line-2,Night,Operator,15,33,1,0,0,0,0,0,0,0,56,84,81,Time pressure
+INC-10489,2025-02-23,Line-3,Day,Operator,6,31,0,0,1,0,1,0,0,0,78,77,62,Lack of training
+INC-10490,2025-02-21,Line-3,Day,Operator,13,34,0,0,1,0,0,0,0,0,84,59,64,Lack of training
+INC-10491,2025-04-13,Line-1,Swing,Technician,31,38,0,1,0,0,0,0,0,0,77,61,93,Equipment failure
+INC-10492,2025-04-21,Line-2,Night,Operator,40,23,1,1,0,0,0,0,0,0,67,74,75,Time pressure
+INC-10493,2025-02-22,Line-4,Day,Operator,36,44,0,0,0,0,0,0,0,0,100,70,93,Complacency
+INC-10494,2025-02-23,Line-3,Swing,Technician,12,40,0,0,0,0,0,0,0,0,81,63,77,Staffing
+INC-10495,2025-03-26,Line-3,Night,Operator,4,40,1,0,1,0,0,0,0,0,65,68,74,Lack of training
+INC-10496,2025-04-26,Line-3,Night,Operator,19,37,1,0,0,0,0,0,0,0,68,67,96,Equipment failure
+INC-10497,2025-05-05,Line-1,Day,Technician,0,34,0,0,0,0,0,0,0,0,77,68,86,Complacency
+INC-10498,2025-02-22,Line-1,Swing,Operator,21,40,0,0,1,0,0,1,0,0,84,73,70,Time pressure
+INC-10499,2025-02-27,Line-4,Day,Maintenance,16,39,0,0,0,0,1,0,0,0,76,69,63,Time pressure
+INC-10500,2025-03-16,Line-2,Night,Operator,12,30,0,0,0,0,0,0,0,0,84,72,78,Lack of training
+INC-10501,2025-03-17,Line-3,Day,Technician,0,28,1,0,0,0,0,0,0,0,52,85,71,Staffing
+INC-10502,2025-03-04,Line-1,Night,Operator,24,34,0,0,0,1,0,0,0,0,85,63,82,Lack of training
+INC-10503,2025-02-18,Line-4,Day,Operator,11,47,0,0,0,0,0,0,0,0,64,78,74,Lack of training
+INC-10504,2025-03-07,Line-3,Day,Operator,3,22,0,0,1,0,0,0,0,0,68,41,70,Time pressure
+INC-10505,2025-05-05,Line-3,Swing,Operator,0,20,0,0,1,0,0,1,0,0,81,69,80,Complacency
+INC-10506,2025-02-24,Line-3,Day,Temp,17,35,0,0,0,0,0,0,0,0,84,82,70,Equipment failure
+INC-10507,2025-03-14,Line-4,Day,Operator,39,34,0,0,0,0,0,0,0,0,86,100,80,Time pressure
+INC-10508,2025-06-05,Line-2,Day,Operator,37,35,1,0,0,0,0,0,0,0,70,69,73,Time pressure
+INC-10509,2025-02-23,Line-4,Night,Maintenance,12,36,1,0,0,1,0,0,0,0,73,81,84,Time pressure
+INC-10510,2025-03-27,Line-3,Day,Supervisor,10,31,1,1,0,0,0,0,0,0,40,60,91,Equipment failure
+INC-10511,2025-05-07,Line-4,Night,Operator,23,47,0,0,0,0,0,0,0,0,67,72,92,Lack of training
+INC-10512,2025-03-25,Line-2,Day,Technician,6,19,0,0,0,0,0,0,0,0,89,68,100,Equipment failure
+INC-10513,2025-04-10,Line-3,Day,Maintenance,21,26,0,0,1,0,0,0,0,0,86,65,77,Lack of training
+INC-10514,2025-04-01,Line-4,Day,Temp,27,33,0,0,0,1,0,1,0,0,79,59,65,Lack of training
+INC-10515,2025-03-22,Line-1,Day,Maintenance,32,19,0,0,0,0,0,0,0,0,85,76,70,Time pressure
+INC-10516,2025-04-20,Line-2,Swing,Technician,16,32,0,0,0,0,0,0,0,0,58,56,84,Lack of training
+INC-10517,2025-03-26,Line-4,Day,Maintenance,15,48,0,0,1,0,0,0,0,0,92,64,94,Lack of training
+INC-10518,2025-03-04,Line-3,Night,Supervisor,7,34,0,0,0,0,0,0,0,0,92,52,93,Time pressure
+INC-10519,2025-03-12,Line-1,Night,Operator,8,36,0,0,0,1,0,1,0,0,83,72,90,Staffing
+INC-10520,2025-03-18,Line-3,Swing,Temp,15,22,0,0,0,0,0,0,0,0,74,89,79,Complacency
+INC-10521,2025-02-27,Line-3,Day,Operator,22,28,0,0,1,0,0,0,0,0,80,80,76,Complacency
+INC-10522,2025-03-13,Line-3,Day,Technician,28,30,1,0,0,0,0,0,0,0,69,81,80,Equipment failure
+INC-10523,2025-03-09,Line-1,Day,Operator,8,31,0,0,0,0,0,0,0,0,88,84,82,Staffing
+INC-10524,2025-03-26,Line-3,Night,Technician,35,45,1,0,0,0,0,0,0,0,65,81,87,Lack of training
+INC-10525,2025-05-20,Line-3,Night,Technician,14,39,0,0,1,0,0,0,0,0,86,77,80,
+INC-10526,2025-03-15,Line-4,Day,Technician,17,23,0,0,0,1,0,0,0,0,86,62,74,Lack of training
+INC-10527,2025-04-27,Line-1,Night,Temp,9,36,0,0,0,0,0,0,0,0,71,53,75,Time pressure
+INC-10528,2025-03-25,Line-1,Night,Operator,0,38,0,1,0,0,0,0,0,0,91,57,69,Time pressure
+INC-10529,2025-03-13,Line-1,Night,Operator,28,44,0,0,0,0,0,0,0,0,73,64,74,Lack of training
+INC-10530,2025-02-25,Line-1,Swing,Operator,26,48,0,0,0,0,0,0,0,0,64,91,83,Complacency
+INC-10531,2025-03-13,Line-2,Day,Supervisor,14,24,0,0,0,0,0,0,0,0,83,100,67,Equipment failure
+INC-10532,2025-03-12,Line-4,Swing,Operator,18,26,0,0,0,0,0,0,0,0,70,89,79,Time pressure
+INC-10533,2025-02-20,Line-3,Day,Supervisor,24,22,0,0,0,0,0,0,0,0,78,58,77,Lack of training
+INC-10534,2025-02-23,Line-1,Day,Maintenance,0,31,0,1,0,0,0,0,0,0,85,52,89,Lack of training
+INC-10535,2025-03-18,Line-1,Day,Operator,11,38,0,0,1,0,0,1,0,0,72,64,57,Equipment failure
+INC-10536,2025-04-26,Line-3,Swing,Maintenance,27,42,1,0,0,0,0,0,0,0,63,41,83,Time pressure
+INC-10537,2025-03-06,Line-1,Night,Temp,2,33,0,0,1,0,0,0,0,0,66,86,71,Complacency
+INC-10538,2025-02-05,Line-2,Night,Technician,21,31,0,0,1,0,0,0,0,0,78,66,82,Equipment failure
+INC-10539,2025-01-25,Line-2,Swing,Maintenance,1,35,1,0,0,0,0,1,0,0,47,47,83,Lack of training
+INC-10540,2025-02-13,Line-3,Swing,Operator,23,26,0,0,0,0,0,0,0,0,76,66,83,Complacency
+INC-10541,2025-03-28,Line-1,Day,Supervisor,17,52,1,0,1,0,0,0,0,0,91,70,63,Time pressure
+INC-10542,2025-02-08,Line-3,Night,Maintenance,0,19,0,0,0,0,0,0,1,2,76,72,79,Complacency
+INC-10543,2025-04-02,Line-2,Night,Technician,31,35,0,1,0,0,0,0,0,0,68,45,75,Equipment failure
+INC-10544,2025-03-26,Line-2,Day,Temp,9,52,1,1,1,0,0,0,0,0,78,46,74,Lack of training
+INC-10545,2025-03-06,Line-1,Night,Temp,8,34,0,0,0,0,0,0,0,0,71,84,77,Lack of training
+INC-10546,2025-02-04,Line-1,Swing,Maintenance,20,32,1,0,0,0,0,0,0,0,66,76,100,Complacency
+INC-10547,2025-02-20,Line-3,Night,Operator,31,30,1,0,1,1,0,0,0,0,52,87,73,Time pressure
+INC-10548,2025-03-02,Line-4,Day,Temp,5,32,0,0,0,0,0,0,0,0,82,78,69,Time pressure
+INC-10549,2025-03-18,Line-3,Night,Operator,18,46,0,0,0,0,0,0,0,0,91,39,69,Complacency
+INC-10550,2025-02-09,Line-1,Swing,Supervisor,23,18,1,0,1,0,0,0,0,0,51,82,85,Staffing
+INC-10551,2025-04-22,Line-3,Day,Maintenance,26,47,1,0,0,1,1,1,0,0,72,88,64,Staffing
+INC-10552,2025-03-17,Line-1,Night,Maintenance,20,21,1,0,0,1,0,1,0,0,97,85,83,Time pressure
+INC-10553,2025-03-21,Line-1,Day,Technician,13,31,0,0,1,0,0,0,0,0,75,92,77,Time pressure
+INC-10554,2025-03-26,Line-4,Swing,Technician,8,30,0,0,0,1,0,0,0,0,86,81,85,
+INC-10555,2025-04-18,Line-2,Night,Operator,19,39,0,0,0,0,0,0,1,1,74,87,81,Staffing
+INC-10556,2025-03-13,Line-3,Night,Operator,5,19,0,0,0,0,1,0,0,0,62,49,83,Time pressure
+INC-10557,2025-03-28,Line-2,Swing,Technician,0,38,1,0,0,0,0,0,0,0,67,83,73,Lack of training
+INC-10558,2025-02-20,Line-3,Swing,Operator,23,52,0,0,1,0,0,0,0,0,81,73,74,Complacency
+INC-10559,2025-05-05,Line-1,Day,Supervisor,28,21,0,0,0,1,0,0,0,0,67,80,86,Staffing
+INC-10560,2025-03-12,Line-3,Night,Technician,0,35,0,0,0,1,0,0,0,0,91,85,68,Complacency
+INC-10561,2025-02-20,Line-3,Day,Operator,5,28,0,1,0,0,0,0,0,0,83,53,67,Complacency
+INC-10562,2025-02-25,Line-3,Night,Temp,25,37,0,0,1,0,0,0,0,0,73,56,62,Time pressure
+INC-10563,2025-01-29,Line-1,Day,Supervisor,42,34,0,0,0,0,0,0,0,0,96,80,91,Lack of training
+INC-10564,2025-02-25,Line-3,Day,Technician,18,28,0,0,0,0,0,0,0,0,65,71,78,Time pressure
+INC-10565,2025-01-22,Line-2,Night,Technician,9,38,0,0,0,0,0,1,0,0,93,71,84,Lack of training
+INC-10566,2025-03-31,Line-2,Swing,Operator,15,50,0,0,0,0,0,0,0,0,79,64,70,Complacency
+INC-10567,2025-03-20,Line-3,Night,Operator,34,32,1,0,1,0,0,0,0,0,56,96,65,Complacency
+INC-10568,2025-02-14,Line-2,Swing,Maintenance,10,40,1,1,0,1,0,0,0,0,68,43,83,Lack of training
+INC-10569,2025-03-07,Line-1,Swing,Technician,8,22,0,0,0,0,0,0,0,0,70,91,96,Lack of training
+INC-10570,2025-03-08,Line-1,Night,Operator,12,25,0,0,0,1,0,1,0,0,70,81,63,Lack of training
+INC-10571,2025-02-11,Line-4,Day,Operator,6,38,1,0,0,0,0,0,0,0,72,78,77,Time pressure
+INC-10572,2025-03-03,Line-1,Day,Technician,19,47,0,0,1,0,0,0,0,0,93,69,57,Equipment failure
+INC-10573,2025-03-09,Line-2,Night,Operator,37,37,0,0,0,0,0,0,0,0,71,72,94,Lack of training
+INC-10574,2025-03-02,Line-1,Day,Maintenance,21,31,0,0,0,0,1,0,0,0,76,74,84,Complacency
+INC-10575,2025-02-20,Line-3,Day,Supervisor,14,33,0,0,0,1,0,0,0,0,67,78,90,Lack of training
+INC-10576,2025-02-14,Line-3,Swing,Operator,14,22,1,0,1,1,0,0,0,0,79,67,86,Lack of training
+INC-10577,2025-03-01,Line-4,Swing,Supervisor,0,39,0,0,0,1,0,0,0,0,76,74,83,Equipment failure
+INC-10578,2025-02-22,Line-2,Swing,Temp,28,41,0,0,0,0,0,0,0,0,75,74,78,Complacency
+INC-10579,2025-03-24,Line-1,Day,Temp,17,29,1,0,0,0,0,0,1,2,68,90,69,Lack of training
+INC-10580,2025-04-20,Line-1,Swing,Operator,15,29,0,1,0,0,0,0,0,0,92,68,88,Complacency
+INC-10581,2025-04-04,Line-2,Swing,Technician,56,36,1,0,0,0,0,0,0,0,60,66,65,Equipment failure
+INC-10582,2025-03-10,Line-3,Swing,Operator,21,30,0,0,0,0,0,0,0,0,90,76,68,Lack of training
+INC-10583,2025-02-21,Line-3,Night,Operator,8,33,0,0,0,1,0,0,0,0,65,76,73,Equipment failure
+INC-10584,2025-04-03,Line-1,Night,Technician,12,52,0,0,1,0,1,0,0,0,78,85,84,Equipment failure
+INC-10585,2025-03-26,Line-1,Night,Technician,31,31,0,0,0,0,0,0,0,0,85,84,85,Complacency
+INC-10586,2025-04-17,Line-3,Swing,Temp,19,30,0,1,0,0,0,0,0,0,71,69,79,Lack of training
+INC-10587,2025-03-13,Line-3,Day,Technician,0,28,1,0,0,1,0,0,0,0,60,74,80,Lack of training
+INC-10588,2025-05-03,Line-4,Night,Maintenance,29,40,0,0,1,0,0,0,0,0,65,63,72,Time pressure
+INC-10589,2025-03-13,Line-1,Day,Maintenance,9,32,0,0,0,0,0,0,0,0,81,84,77,Lack of training
+INC-10590,2025-02-21,Line-1,Night,Operator,40,28,0,0,1,0,0,0,0,0,77,94,61,Staffing
+INC-10591,2025-02-24,Line-4,Night,Temp,30,45,1,0,0,0,0,0,0,0,47,71,91,Equipment failure
+INC-10592,2025-03-23,Line-2,Day,Operator,12,46,0,1,0,0,0,1,0,0,80,70,66,Equipment failure
+INC-10593,2025-02-22,Line-4,Swing,Supervisor,33,28,0,0,0,0,0,1,0,0,68,70,75,Staffing
+INC-10594,2025-05-02,Line-1,Day,Operator,18,18,0,0,1,0,0,0,0,0,77,82,70,Time pressure
+INC-10595,2025-03-20,Line-3,Day,Technician,28,43,0,0,0,0,0,0,0,0,76,63,79,Time pressure
+INC-10596,2025-03-09,Line-1,Swing,Temp,23,27,0,0,0,0,0,0,0,0,73,59,81,Lack of training
+INC-10597,2025-03-11,Line-2,Day,Temp,7,41,0,0,0,0,0,0,0,0,73,78,74,Lack of training
+INC-10598,2025-03-02,Line-2,Swing,Technician,10,18,0,0,0,0,0,0,0,0,73,79,75,Complacency
+INC-10599,2025-02-02,Line-4,Night,Operator,30,42,0,0,0,0,0,0,0,0,74,76,71,Lack of training
+INC-10446,2025-03-26,Line-3,Day,Maintenance,26,34,0,0,0,0,0,0,0,0,97,70,77,Staffing
+INC-10404,2025-03-17,Line-1,Night,Temp,23,33,0,0,1,0,0,1,0,0,67,74,87,Time pressure
+INC-10509,2025-02-23,Line-4,Night,Maintenance,12,36,1,0,0,1,0,0,0,0,73,81,84,Time pressure
+INC-10455,2025-03-14,Line-2,Day,Operator,33,47,1,0,1,1,0,0,0,0,52,57,69,Equipment failure
+INC-10201,2025-02-24,Line-2,Swing,Operator,37,37,0,0,0,0,0,0,0,0,87,86,82,Time pressure
+INC-10023,2025-03-13,Line-4,Night,Operator,32,45,0,0,0,0,0,0,0,0,64,80,85,Time pressure
+INC-10415,2025-03-12,Line-3,Swing,Technician,18,35,0,0,1,1,0,1,0,0,89,59,77,Equipment failure
+INC-10548,2025-03-02,Line-4,Day,Temp,5,32,0,0,0,0,0,0,0,0,82,78,69,Time pressure
+INC-10066,2025-01-29,Line-2,Night,Supervisor,29,37,0,0,0,0,1,0,0,0,72,75,57,Lack of training
+INC-10165,2025-03-21,Line-1,Night,Operator,34,34,0,0,0,1,0,1,0,0,72,73,88,Complacency
